@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://leave-management-system-yl4e.onrender.com";
 
 export default function LeaveForm() {
     const [employees, setEmployees] = useState([]);
